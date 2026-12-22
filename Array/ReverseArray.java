@@ -5,7 +5,7 @@ public class ReverseArray {
         for(int i = 0; i < n; i++) {
             temp[n - i - 1] = arr[i];
         }
-        for (int i = 0; i < n; i++) {
+        for(int i = 0; i < n; i++) {
             arr[i] = temp[i];
         }
         return arr;
