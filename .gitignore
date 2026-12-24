@@ -9,3 +9,5 @@ ReverseArray.class
 # Strings
 ReverseString.class
 ReverseString_Optimal.class
+PalindromeCheck.class
+PalindromeCheck_Optimal.class
