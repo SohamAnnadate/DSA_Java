@@ -15,4 +15,6 @@ LargestOddNum.class
 LongestCommonPrefix.class
 IsomorphicString.class
 RotateString.class
-
+ValidAnagram.class
+ValidAnagram_Optimal.class
+  
